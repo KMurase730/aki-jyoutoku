@@ -65,7 +65,7 @@ function txtchange1() {
 
 // 練習問題6-12
 function imgchange1() {
-    document.getElementById('logo').src = './image/bulbon.gif';
+    document.getElementById('logo').src = './image/jyosaijyo.jpg';
 }
 function imgback1() {
     document.getElementById('logo').src = './image/jyosairogo.jpg';
@@ -74,7 +74,7 @@ function imgback1() {
 // 練習問題6-14
 function changePhoto() {
     document.getElementById('myphoto').innerHTML =
-        '<img src="image/46984_0.jpg" alt="自分の写真(変な顔)" width="300">';
+        '<img src="./image/46984_0.jpg" alt="自分の写真(変な顔)" width="300">';
 }
 function returnPhoto() {
     document.getElementById('myphoto').innerHTML =
