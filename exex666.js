@@ -1,73 +1,82 @@
-function sayhello61(){
-  alert('Hello, Function!');
+// 練習問題6.1
+function sayhello61() {
+    alert('Hello, Function!');
 }
 
-function Goodbye() {
-alert('Goodbye.');
-}
-
-function gazo610()
-{document.getElementById('who610').innerHTML=
-'<img src="./image/syoutoudenkyuu.png" alt="オン">’
-;}
-
-function txtchange1() {
-document.getElementById('txt1').innerHTML = 'ナンバーワン！';
-}
-
-function imgchange1() {
- document.getElementById('logo').src ='./image/bulbon.gif';
-}
-
-function changePhoto() {
-    document.getElementById('myphoto').innerHTML =
-    '<img src="./image/46984_0.jpg" alt="別の表情" width="300">';
-}
-
-function returnPhoto() {
-    document.getElementById('myphoto').innerHTML =
-    '<img src="./image/46983_0.jpg" alt="自分の写真" width="300">';
-}
-
+// 練習問題6.4
 var who64 = 'world';
 function sayhello64() {
-alert('Hello, ' + who64 + '!');
+    alert('Hello, ' + who64 + '!');
 }
 function taro64() {
-who64 = '太郎';
-
+    who64 = '太郎';
+}
 function hanako64() {
-who64 = '花子';
+    who64 = '花子';
 }
 
-function kita(name) {
-    alert(name + "が来た");
+// 練習問題6.5
+var who65 = 'world';
+function sayhello65() {
+    alert('Hello, ' + who65 + '!');
 }
-
+function kita65() {
+    alert(who65 + 'が来た');
+}
 function taro65() {
-    kita("太郎");
+    who65 = '太郎';
+    kita65();
 }
-
 function hanako65() {
-    kita("花子");
+    who65 = '花子';
+    kita65();
 }
 
+// 練習問題6.6・6.7
 var who66 = 'world';
 function sayhello66() {
-alert('Hello, ' + who66 + '!');
+    alert('Hello, ' + who66 + '!');
 }
 function someone(x) {
-who66 = x;
+    who66 = x;
 }
 
+// 練習問題6-8
 function sayhello68() {
-alert('Hello, ' + document.getElementById(‘who68').innerHTML +
-'!');
+    alert('Hello, ' + document.getElementById('who68').innerHTML + '!');
 }
 function taro68() {
-document.getElementById(‘who68').innerHTML = '太郎';
+    document.getElementById('who68').innerHTML = '太郎';
 }
 function hanako68() {
-document.getElementById(‘who68').innerHTML = '花子';
+    document.getElementById('who68').innerHTML = '花子';
 }
 
+// 練習問題6-10
+function gazo610() {
+    document.getElementById('who610').innerHTML =
+        '<img src="./image/bulbon.gif" alt="オン">';
+}
+
+// 練習問題6-11
+function txtchange1() {
+    document.getElementById('txt1').innerHTML = 'ナンバーワン！';
+}
+
+// 練習問題6-12
+function imgchange1() {
+    document.getElementById('logo').src = './image/bulbon.gif';
+}
+function imgback1() {
+    document.getElementById('logo').src = './image/jyosairogo.jpg';
+}
+
+// 練習問題6-14
+function changePhoto() {
+    document.getElementById('myphoto').innerHTML =
+        '<img src="./image/46983_1.jpg" alt="自分の写真(変な顔)" width="300">';
+}
+function returnPhoto() {
+    document.getElementById('myphoto').innerHTML =
+        '<img src="./image/46983_0.jpg" alt="自分の写真(まじめ)" width="300">';
+}
