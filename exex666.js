@@ -81,28 +81,16 @@ function returnPhoto() {
         '<img src="./image/46983_0.jpg" alt="自分の写真(まじめ)" width="300">';
 }
 
-//6-15
-function hyoji() {
-var str = "一文字ずつ表示します。";
-var cnt = document.timer.moji.value.length;
-if ( cnt < 11 ) {document.timer.moji.value = str.substr(0,cnt+1); }
-else {document.timer.moji.value = ""; } }
-function startfnc() {setInterval("hyoji()",1000); 
-
-}
-
-//6-16
-function mes() {
-alert("3秒経ちました！");
-
-}
-
 // 6-15
 function hyoji() {
 var str = "一文字ずつ表示します。";
 var cnt = document.timer.moji.value.length;
-if ( cnt < 11 ) {document.timer.moji.value = str.substr(0,cnt+1);}
-else {document.timer.moji.value = "";}
+if ( cnt < 11 ) {
+document.timer.moji.value = str.substr(0,cnt+1);
+}
+else {
+document.timer.moji.value = "";
+}
 }
 function startfnc() {
 setInterval("hyoji()",1000);
@@ -117,12 +105,16 @@ alert("3秒経ちました！");
 function hyoji17() {
 var str17 = "一文字ずつ表示します。";
 var cnt17 = document.timer17.moji17.value.length;
-if ( cnt17 < 11 ) {document.timer17.moji17.value = str17.substr(0,cnt17+1);}
-else {document.timer17.moji17.value = "";}
+if ( cnt17 < 11 ) {
+document.timer17.moji17.value = str17.substr(0,cnt17+1);
+}
+else {
+document.timer17.moji17.value = "";
+}
 setTimeout("hyoji17()",1000);
 }
 
-//6-18
+// 6-18
 function change618() {
 document.getElementById('pic618').src = "bulbon.gif";
 setTimeout("back618()", 3000);
@@ -138,53 +130,75 @@ alert('Hello, ' + document.getElementById('who71').value + '!');
 
 // 7-2
 function add() {
-var x = document.getElementById('input1').value;
-var y = document.getElementById('input2').value;
+var x = Number(document.getElementById('input1').value);
+var y = Number(document.getElementById('input2').value);
 alert(x+y);
 }
-//7-3
+
+// 7-3
 function bmi73() {
 var h = Number(document.getElementById('height73').value) / 100;
 var w = Number(document.getElementById('weight73').value);
 alert(w / h / h);
 }
-// 7-4,7-5
-function nazo() {
-if (document.getElementById('answer').value == '夢') {
+
+// 7-4
+function nazo74() {
+if (document.getElementById('answer74').value == '夢') {
+alert('あたり！');
+}
+}
+
+// 7-5
+function nazo75() {
+if (document.getElementById('answer75').value == '夢') {
 alert('あたり！');
 } else {
 alert('はずれ！');
 }
 }
-//7-6
-function nazo() {
-if (document.getElementById('answer').value != '夢') {
+
+// 7-6
+function nazo76() {
+if (document.getElementById('answer76').value != '夢') {
 alert('はずれ！');
 } else {
 alert('あたり！');
 }
 }
-// 7-7,7-8
+
+// 7-7
 function nazo77() {
-if (document.getElementById('answer77').value == '夢') {
+if (document.getElementById('answer77').value = '夢') {
 alert('あたり！');
 } else {
 alert('はずれ！');
 }
 }
-//7-9
-function nazo() {
-var a = document.getElementById('answer').value;
+
+// 7-8
+function nazo78() {
+if (document.getElementById('answer78').value == '夢') {
+alert('あたり！');
+} else {
+alert('はずれ！');
+}
+}
+
+// 7-9
+function nazo79() {
+var a = document.getElementById('answer79').value;
 if (a == '夢' || a == 'ゆめ') {
 alert('あたり！');
 } else {
 alert('はずれ！');
 }
 }
-//7-10
-function bmi73() {
-var h = Number(document.getElementById('height73').value) / 100;
-var w = Number(document.getElementById('weight73').value);
+
+// 7-10
+function bmi710() {
+var h = Number(document.getElementById('height710').value) / 100;
+var w = Number(document.getElementById('weight710').value);
 var bmi = w / h / h;
 if (bmi < 18.5) {
 alert(bmi + ' 低体重');
@@ -194,7 +208,8 @@ alert(bmi + ' 普通');
 alert(bmi + ' 肥満');
 }
 }
-//7-11
+
+// 7-11
 function uruu711() {
 var y = Number(document.getElementById('year711').value);
 if (y % 400 == 0) {
