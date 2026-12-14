@@ -80,3 +80,10 @@ function returnPhoto() {
     document.getElementById('myphoto').innerHTML =
         '<img src="./image/46983_0.jpg" alt="自分の写真(まじめ)" width="300">';
 }
+//6-15
+function hyoji() {
+//表示する文字
+var str = "一文字ずつ表示します。";
+//テキストボックスの文字数
+var cnt = document.timer.moji.value.length;
+//文字が全部表示されているか確認
