@@ -235,3 +235,9 @@ alert('閏年');
 alert('平年');
 }
 }
+
+// 6-9
+function gazo69() {
+    document.getElementById('who69').innerHTML =
+        '<img src="./image/destroy.png" alt="デストロイモード" width="300">';
+}
