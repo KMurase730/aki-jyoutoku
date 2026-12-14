@@ -129,11 +129,11 @@ setTimeout("hyoji17()",1000);
 
 // 6-18
 function change618() {
-document.getElementById('pic618').src = "bulbon.gif";
+document.getElementById('pic618').src = "./image/denkyuu.png";
 setTimeout("back618()", 3000);
 }
 function back618() {
-document.getElementById('pic618').src = "bulboff.gif";
+document.getElementById('pic618').src = "./image/syoutoudenkyuu.png";
 }
 
 // 7-1
