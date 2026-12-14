@@ -68,7 +68,7 @@ function hanako68() {
 // 6-10
 function gazo610() {
     document.getElementById('who610').innerHTML =
-        '<img src="./image/bulbon.gif" alt="オン">';
+        '<img src="./image/denkyuu.png" alt="オン">';
 }
 
 // 6-11
