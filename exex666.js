@@ -71,7 +71,7 @@ function imgback1() {
     document.getElementById('logo').src = './image/jyosairogo.jpg';
 }
 
-// 練習問題6-14
+// 6-14
 function changePhoto() {
     document.getElementById('myphoto').innerHTML =
         '<img src="./image/46984_0.jpg" alt="自分の写真(変な顔)" width="300">';
@@ -80,10 +80,20 @@ function returnPhoto() {
     document.getElementById('myphoto').innerHTML =
         '<img src="./image/46983_0.jpg" alt="自分の写真(まじめ)" width="300">';
 }
+
 //6-15
 function hyoji() {
-//表示する文字
 var str = "一文字ずつ表示します。";
-//テキストボックスの文字数
 var cnt = document.timer.moji.value.length;
-//文字が全部表示されているか確認
+if ( cnt < 11 ) {document.timer.moji.value = str.substr(0,cnt+1); }
+else {document.timer.moji.value = ""; } }
+function startfnc() {setInterval("hyoji()",1000); 
+
+}
+
+//6-16
+function mes() {
+alert("3秒経ちました！");
+    
+}
+
