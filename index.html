@@ -186,67 +186,142 @@
 <h1>練習問題6-15</h1>
 
     <form name="timer">
-<input type="button" value="スタート"onclick="startfnc()">
-<br>
-<input type="text" name="moji" size="30"value=""> 
-    </form>
+    <input type="button" value="スタート"onclick="startfnc()">
+    <br>
+    <input type="text" name="moji" size="30"value=""> 
+        </form>
     
 <h1>練習問題6-16</h1>
     
-<form> <input type="button" value="Timer"onclick="setTimeout('mes()',3000)">
-</form>
+    <form> <input type="button" value="Timer"onclick="setTimeout('mes()',3000)"></form>
 
 <h1>練習問題6-17</h1>    
 
-<form name="timer17">
-<input type="button" value="スタート"onclick="hyoji17()">
-<br>
-<input type="text" name="moji17" size="30" value="">
-</form>
+    <form name="timer17">
+    <input type="button" value="スタート"onclick="hyoji17()">
+    <br>
+    <input type="text" name="moji17" size="30" value="">
+        </form>
 
- <h1>練習問題6-15 タイマー（setInterval）</h1>
-<form name="timer">
-<input type="button" value="スタート" onclick="startfnc()">
-<br>
-<input type="text" name="moji" size="30" value="">
-</form>
+<h1>練習問題6-15 タイマー（setInterval）</h1>
+    <form name="timer">
+    <input type="button" value="スタート" onclick="startfnc()">
+    <br>
+    <input type="text" name="moji" size="30" value="">
+    </form>
 
 <h1>練習問題6-16</h1>
-<form>
-<input type="button" value="Timer" onclick="setTimeout('mes()',3000)">
-</form>
+    <form>
+    <input type="button" value="Timer" onclick="setTimeout('mes()',3000)">
+    </form>
 
 <h1>練習問題6-17</h1>
     
-<form name="timer17">
-<input type="button" value="スタート" onclick="hyoji17()">
-<br>
-<input type="text" name="moji17" size="30" value="">
-</form>
+    <form name="timer17">
+    <input type="button" value="スタート" onclick="hyoji17()">
+    <br>
+    <input type="text" name="moji17" size="30" value="">
+    </form>
 
 <h1>練習問題7-1</h1>
     
-<input type="button" value="あいさつ" onclick="sayhello71();">
-<p>誰？<input type="text" id="who71"></p>
+    <input type="button" value="あいさつ" onclick="sayhello71();">
+    <p>誰？<input type="text" id="who71"></p>
 
 <h1>練習問題7-2</h1>
-<p>
-<input type="text" id="input1">+<input type="text" id="input2">
-<input type="button" value="計算" onclick="add();">
-</p>
+    <p>
+    <input type="text" id="input1">+<input type="text" id="input2">
+    <input type="button" value="計算" onclick="add();">
+    </p>
 
 <h1>練習問題7-4</h1>
-<p>目を閉じてないと見られないものはなーに？</p>
-<p>
-答（漢字１文字で）：<input type="text" id="answer">
-<input type="button" value="解答" onclick="nazo();">
-</p>
+    <p>目を閉じてないと見られないものはなーに？</p>
+    <p>
+    答（漢字１文字で）：<input type="text" id="answer">
+    <input type="button" value="解答" onclick="nazo();">
+    </p>
 
 <h1>練習問題7-7 なぞなぞ</h1>
-<input type="text" id="answer77">
-<input type="button" value="解答" onclick="nazo77();">
-   
+    <input type="text" id="answer77">
+    <input type="button" value="解答" onclick="nazo77();">
 
+<h1>練習問題6-15 タイマー（setInterval）</h1>
+    <form name="timer">
+    <input type="button" value="スタート" onclick="startfnc()">
+    <br>
+    <input type="text" name="moji" size="30" value="">
+    </form>
+
+<h1>練習問題6-16 タイマー（setTimeout）</h1>
+    <form>
+    <input type="button" value="Timer" onclick="setTimeout('mes()',3000)">
+    </form>
+
+<h1>練習問題6-17 タイマー（setTimeoutで繰り返し）</h1>
+    <form name="timer17">
+    <input type="button" value="スタート" onclick="hyoji17()">
+    <br>
+    <input type="text" name="moji17" size="30" value="">
+    </form>
+
+<h1>練習問題6-18 画像切り替え</h1>
+    <img id="pic618" src="bulboff.gif">
+    <input type="button" value="切り替え" onclick="change618();">
+
+<h1>練習問題7-1 テキスト入力の練習</h1>
+    <input type="button" value="あいさつ" onclick="sayhello71();">
+    <p>誰？<input type="text" id="who71"></p>
+
+<h1>練習問題7-2 足し算</h1>
+    <p>
+    <input type="text" id="input1">+<input type="text" id="input2">
+    <input type="button" value="計算" onclick="add();">
+    </p>
+
+<h1>練習問題7-3 ボディマス指数</h1>
+    <p>身長(cm)<input type="text" id="height73">
+    体重(kg)<input type="text" id="weight73">
+    <input type="button" value="計算" onclick="bmi73();"></p>
+
+<h1>練習問題7-4 なぞなぞ</h1>
+    <p>目を閉じてないと見られないものはなーに？</p>
+    <p>答（漢字１文字で）：<input type="text" id="answer74">
+    <input type="button" value="解答" onclick="nazo74();"></p>
+
+<h1>練習問題7-5 なぞなぞ（else）</h1>
+    <p>目を閉じてないと見られないものはなーに？</p>
+    <p>答（漢字１文字で）：<input type="text" id="answer75">
+    <input type="button" value="解答" onclick="nazo75();"></p>
+
+<h1>練習問題7-6 なぞなぞ（等しくない）</h1>
+    <p>目を閉じてないと見られないものはなーに？</p>
+    <p>答（漢字１文字で）：<input type="text" id="answer76">
+    <input type="button" value="解答" onclick="nazo76();"></p>
+
+<h1>練習問題7-7 なぞなぞ（代入の罠）</h1>
+    <input type="text" id="answer77">
+    <input type="button" value="解答" onclick="nazo77();">
+
+<h1>練習問題7-8 なぞなぞ（修正版）</h1>
+    <input type="text" id="answer78">
+    <input type="button" value="解答" onclick="nazo78();">
+
+<h1>練習問題7-9 なぞなぞ（夢・ゆめ）</h1>
+    <p>目を閉じてないと見られないものはなーに？</p>
+    <p>答：<input type="text" id="answer79">
+    <input type="button" value="解答" onclick="nazo79();"></p>
+
+<h1>練習問題7-10 ボディマス指数（判定付き）</h1>
+    <p>身長(cm)<input type="text" id="height710">
+    体重(kg)<input type="text" id="weight710">
+    <input type="button" value="計算" onclick="bmi710();"></p>
+
+<h1>練習問題7-11 閏年判定</h1>
+    <p>西暦<input type="text" id="year711">
+    <input type="button" value="判定" onclick="uruu711();"></p>
+
+</body>
+</html>
 
 
 
