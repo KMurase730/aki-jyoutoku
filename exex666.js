@@ -97,3 +97,63 @@ alert("3秒経ちました！");
     
 }
 
+// 練習問題6-15
+function hyoji() {
+var str = "一文字ずつ表示します。";
+var cnt = document.timer.moji.value.length;
+if ( cnt < 11 ) {
+document.timer.moji.value = str.substr(0,cnt+1);
+}
+else {
+document.timer.moji.value = "";
+}
+}
+function startfnc() {
+setInterval("hyoji()",1000);
+}
+
+// 練習問題6-16
+function mes() {
+alert("3秒経ちました！");
+}
+
+// 練習問題6-17
+function hyoji17() {
+var str17 = "一文字ずつ表示します。";
+var cnt17 = document.timer17.moji17.value.length;
+if ( cnt17 < 11 ) {
+document.timer17.moji17.value = str17.substr(0,cnt17+1);
+}
+else {
+document.timer17.moji17.value = "";
+}
+setTimeout("hyoji17()",1000);
+}
+
+// 練習問題7-1
+function sayhello71() {
+alert('Hello, ' + document.getElementById('who71').value + '!');
+}
+
+// 練習問題7-2
+function add() {
+var x = document.getElementById('input1').value;
+var y = document.getElementById('input2').value;
+alert(x+y);
+}
+
+// 練習問題7-4
+function nazo() {
+if (document.getElementById('answer').value == '夢') {
+alert('あたり！');
+}
+}
+
+// 練習問題7-7
+function nazo77() {
+if (document.getElementById('answer77').value = '夢') {
+alert('あたり！');
+} else {
+alert('はずれ！');
+}
+}
